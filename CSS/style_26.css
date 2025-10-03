@@ -1,0 +1,31 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+
+table{
+    margin: 80px auto;
+    border-spacing: 0px;
+    border-collapse: collapse;
+
+}
+
+th{
+    background-color: rgb(43, 226, 189);
+    color: white;
+    padding: 10PX;
+    border: 1px solid rgb(0, 0, 0);
+}  
+
+
+td{
+    padding: 10px;
+    border: 1px solid black;
+    /* border-bottom: 1px solid rgb(0, 0, 0);
+    border-left: 1px solid black; */
+}
+
+tr:nth-child(even){
+    background-color: aqua;
+}

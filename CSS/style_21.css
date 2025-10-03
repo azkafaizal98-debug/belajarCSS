@@ -1,0 +1,78 @@
+/* Form registrasi */
+
+
+ *{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+
+form{
+    width: 500px;
+   margin: 40px auto;
+   border: 2px solid aqua;
+   padding: 15px 20px;
+   border-radius: 8px;
+}
+
+
+input[type="text"]{
+    width: 35%;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+    margin-top: 50px;
+}
+
+input[type="email"],input[type="password"]{
+   display: block;
+   width: 100%;
+   padding: 10px;
+   box-sizing: border-box;
+   margin-top: 10px;
+}
+
+
+input{
+    border: none;
+    border-bottom: 1px solid black;
+    
+}
+
+
+
+button{
+   width: 50%;
+   margin-top: 15px;
+   padding: 8px;
+   margin-left: 25%;
+   border-radius: 8px;
+   border: none;
+   border-bottom: 1px solid black;
+   font-weight: bold;
+   background-color: aqua;
+}
+
+
+button:hover{
+     color: aqua;
+    background-color: white;
+   font-weight: 1000;
+}
+
+
+h3{
+    font-weight: 1000;
+    text-decoration: underline;  
+}
+
+
+input:hover{
+    color: aqua;
+    background-color: white;
+}
+
+input::placeholder{
+    color: aqua;
+}

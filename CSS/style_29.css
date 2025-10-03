@@ -1,0 +1,31 @@
+.kotak{
+    width: 300px;
+    height: 300px;
+    background-color: aqua;
+    margin: 100px auto;
+    
+
+     transition: 0.5s all 0.8s ease;
+    /* transition-duration: 1s;
+    transition-property: all;
+    transition-delay: 1s;
+    transition-timing-function:ease-in-out; */
+}
+
+
+.kotak:hover{
+    width: 1000px;
+   height: 400px;
+   background-color: blueviolet;
+}
+
+
+p{
+    display: flexbox;
+}
+
+
+p:hover{
+    color: yellow;
+    display: none;
+}

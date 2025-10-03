@@ -1,0 +1,10 @@
+p cite{
+    color: rgb(24, 145, 232);
+}
+blockquote cite{
+    color: rgb(93, 0, 255);
+}
+
+article p{
+    font-size: 24px;
+}

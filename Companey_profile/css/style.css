@@ -1,0 +1,112 @@
+:root{
+    --putih: #F0F0F0;
+    --cream-putih: #F5EFE6;
+    --cream: #E8DFCA;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html,body{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#nav-container{
+    background-color: var(--cream);
+    position: sticky;
+    top: 0px;
+}
+
+.nav-flex{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 60px;
+    padding-left: 10px ;
+}
+
+.nav-flex label,#humberger{
+    display: none;
+}
+
+nav ul{
+    width: 100%;
+    list-style-type: none ;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a{
+    display: block;
+    color: black;
+    padding: 0px 16px;
+    text-decoration:none;
+    text-transform: uppercase;
+    line-height: 60px;
+}
+
+nav ul li a:hover{
+    background-color: var(--cream-putih);
+    transition: all 0.5s;
+}
+
+.nav-barnd{
+    margin: 14px 0 0 10px;
+    color: black;
+    padding: 20px;
+}
+
+/* Smartphone */
+
+@media  screen and (max-width:768px) {
+    #nav-container .nav-flex label{
+        display: inline-block;
+        color: black;
+        font-style: normal;
+        font-size: 32px;
+        padding: 8px;
+    }
+
+    /* susun ulang menu menjadi vertikal */
+    #nav-container .nav-flex{
+        width: 100%;
+
+    }
+
+    nav ul{
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: var(--cream);
+    }
+
+    nav ul li a {
+       display: block;
+       padding: 0 45px;
+       color: black;
+       height: auto;
+    }
+
+    /* memindah posisi brand */
+    .nav-brand h2{
+        position: absolute;
+        right: 20px;
+    }
+
+    /* Menampilkan / Menyembunyikan Menu */
+
+    #nav-container nav {
+        display: none;
+    }
+
+    #nav-container .nav-flex input:checked ~ nav {
+        display: flex;
+    }
+}

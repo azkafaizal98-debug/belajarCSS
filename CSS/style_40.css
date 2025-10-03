@@ -1,0 +1,32 @@
+:root {
+    --biru :rgb(0, 0, 255);
+    --merah : red;
+    --ukuran : 20px;
+    --panjang : 100%;
+    --tinggi : 100%;
+    --biru-muda : aqua;
+    --orange : orange;
+    --kolom-p: 40%;
+    --tengah : center;
+}
+
+.variabel{
+    width: var(--panjang);
+    height: var(--tinggi);
+    border: 2px solid var(--orange);
+    padding: var(--ukuran);
+}
+
+.variabel p {
+    text-align: var(--tengah);
+    color: var(--biru);
+    font-size: var(--ukuran);
+    background-color: var(--biru-muda);
+    width: var(--kolom-p);
+    height: var(--tinggi)
+}
+
+h2{
+    color: var(--merah);
+    font-size: var(--ukuran);
+}

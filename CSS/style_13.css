@@ -1,0 +1,18 @@
+/* Border style */
+
+
+
+hr{
+    border: 4px solid aqua;
+}
+
+
+.lv{
+    width: 200px;
+    height: 200px;
+   border-left-style: solid;
+   border-top-style: dashed ;
+   border-right-style: groove ;
+   border-bottom-style: double;
+    
+}

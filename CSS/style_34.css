@@ -1,0 +1,32 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: aquamarine;
+}
+
+.box{
+    width: 800px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.box .icon{
+    width: 100px;
+    height: 100px;
+    padding: 8px;
+    margin: 10px;
+    border-radius: 8px;
+    background-color: white;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.box .icon:hover{
+    background-color: yellow;
+    margin-top: 20px;
+}

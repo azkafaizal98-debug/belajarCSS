@@ -1,0 +1,17 @@
+/* Display */
+
+
+
+a, input{
+    display: block;
+    margin-top: 5px;
+}
+
+
+ul li{
+    display: inline-block;
+    margin: 2px;
+    height: 200px;
+    width: 100px;
+    background-color: aqua
+}

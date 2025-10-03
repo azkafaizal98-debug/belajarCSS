@@ -1,0 +1,25 @@
+.navigasi:link {
+    color: aqua;
+}
+
+.navigasi:visited{
+    color: black;
+}
+
+.navigasi:hover{
+    background-color: blueviolet;
+    color: aliceblue;
+}
+
+.navigasi:active {
+    color: yellow;
+}
+
+ul li a:link {
+    color: rgb(215, 136, 0);
+}
+
+ul li a:hover {
+    background-color: rgb(230, 0, 0);
+    color: aliceblue;
+}

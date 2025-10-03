@@ -1,0 +1,12 @@
+/* Line Height
+text Indent */
+
+
+
+.p1{
+    line-height: 40px;
+}
+
+.p2{
+    text-indent: 40px;
+}
